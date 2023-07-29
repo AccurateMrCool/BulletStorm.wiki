@@ -2,7 +2,9 @@
 BASIC:
 
 Soldier: Moves towards the player and fires when in range. This enemy will likely patrol an area but engage when it detects the player.
+
 Sniper: Stays a distance away from the player and attacks with a long-range weapon when the player is within line of sight.
+
 Heavy: Similar to the soldier but slow-moving. Has a high amount of health and deals a high amount of damage.
 
 ADVANCED:
