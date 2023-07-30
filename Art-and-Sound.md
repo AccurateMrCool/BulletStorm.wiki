@@ -1,6 +1,7 @@
 **ART**
 
-Player Sprite: Animations for movement and shooting, taking damage, reloading, dying, and support for dual wielding.
+**Player Sprite:**
+Animations for movement and shooting, taking damage, reloading, dying, and support for dual wielding.
 
 Enemy Sprites: Each enemy will need similar animations to the player. A variety of sprites will be needed for the different enemy types
 
