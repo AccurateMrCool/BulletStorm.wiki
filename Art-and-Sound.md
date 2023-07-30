@@ -14,5 +14,11 @@ Effects: Gunshots, explosions, enemies being hit, enemies dying, environmental h
 
 **SOUND**
 
-Sound Effects: 
+Sound Effects: Explosions, hitmarkers, footsteps, reloads, UI clicks, Weapons -(Gunfire, projectiles)
+
+Ambient Sounds: Background noise of environment, hum of machinery, echoing drip of water, crackle of fire, breeze through trees, hum of flickering light
+
+Music: Exploring, combat, boss fights, menu screens.
+
+Voice Clips: Sound of player grunting or enemies yelling or talking.
 
