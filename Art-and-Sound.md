@@ -26,7 +26,7 @@ Explosions, hitmarkers, footsteps, reloads, UI clicks, Weapons -(Gunfire, projec
 **Ambient Sounds:** 
 Background noise of environment, hum of machinery, echoing drip of water, crackle of fire, breeze through trees, hum of flickering light
 
-**Music: **
+**Music:**
 Exploring, combat, boss fights, menu screens.
 
 **Voice Clips:**
