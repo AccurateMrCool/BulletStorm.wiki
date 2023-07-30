@@ -29,6 +29,6 @@ Background noise of environment, hum of machinery, echoing drip of water, crackl
 **Music: **
 Exploring, combat, boss fights, menu screens.
 
-**Voice Clips: **
+**Voice Clips:**
 Sound of player grunting or enemies yelling or talking.
 
