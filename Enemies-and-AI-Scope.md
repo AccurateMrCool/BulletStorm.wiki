@@ -2,6 +2,8 @@
 
 BASIC:
 
+Scout: Does not engage in combat but patrols/guards an area. If it spots the player it will alert other enemies of the players location.
+
 Soldier: Moves towards the player and fires when in range. This enemy will likely patrol an area but engage when it detects the player.
 
 Sniper: Stays a distance away from the player and attacks with a long-range weapon when the player is within line of sight.
