@@ -12,10 +12,10 @@ Heavy: Similar to the soldier but slow-moving. Has a high amount of health and d
 
 Smart:
 
-Stalker: Actively hunts the player. Will search the player's last known location if it loses line of sight and continues searching nearby areas.
+Stalker: Rogue enemy that actively hunts the player. Engages in combat with the player as soon as the player is within line of sight. Will continue to pursue the player if the player runs away. High health and high damage, is fast
 
 Assassin: Attempts to sneak up on the player and attack from behind. If detected, it tries to run away and hide. Will attempt to sneak up on the player again after some time has passed.
 
 Commander: Makes basic enemies smarter by 'commanding' them to search for the player. If this enemy is killed the basic enemies return to their basic AI.
 
-Echo: Only appears when an enemy died before completing a level. Similar behavior to the assassin except it won't sneak up on the player but it will run away. When the player engages in combat with it, it will fight using the player's previously dropped weapons. When defeated the player will be able to collect the loot they lost the previous run
+Echo: Only appears when an enemy died before completing a level. Has similar behavior to the assassin except it won't sneak up on the player but it will run away. When the player engages in combat with it, it will fight using the player's previously dropped weapons. When defeated the player will be able to collect the loot they lost the previous run
